@@ -1,0 +1,9 @@
+# Python 3.12. Install the appropriate PyTorch build for your hardware first.
+torch==2.6.0
+numpy==2.4.3
+
+# Only needed to generate the semantic feature cache from Qwen3-4B.
+transformers==4.51.3
+accelerate==1.6.0
+huggingface-hub==0.36.2
+safetensors==0.8.0

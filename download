@@ -1,0 +1,37 @@
+# Local resources and generated results
+/data/
+/features/
+/models/
+/result/
+/results/
+/exports/
+/backups/
+/experiments/deep_herb/semantic/
+*.csv
+*.tsv
+*.jsonl
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.log
+*.zip
+
+# Python, local environments, editor settings and credentials
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+.env
+.env.*
+.cache/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
